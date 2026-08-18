@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_outliers_iqr_macro",
+  "source_file": "Code Task 3.sas",
+  "source_blob_sha": "d3489ef8eff7713cc7af2d75747994a89f42c679",
+  "source_commit": "e19ec34d8adedc92aecae94f3b8e87213989ea56",
+  "notes": "Exercises the %Outliers macro (lines 113-146 of Code Task 3.sas), copied verbatim, against a 12-row mock firm-year panel of sale values with two deliberate outliers in 2016 (9999 and -200). The macro's IQR-based mild-outlier correction (PROC MEANS P25/P75, MERGE, conditional cap at P25-1.5*IQR / P75+1.5*IQR) runs and correctly clips both outliers to the annual boundary while leaving in-range values untouched. The repo chains this macro across 11 variables inside the full WRDS pipeline and never calls it standalone; this bundle supplies a minimal caller for one variable."
+}

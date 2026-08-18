@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_beta_descriptive_stats",
+  "source_file": "Code Task 2.sas",
+  "source_blob_sha": "c52728ef2fde5692c80c6699c39afa3915a15381",
+  "source_commit": "e19ec34d8adedc92aecae94f3b8e87213989ea56",
+  "notes": "Adapts the SIC-to-FFI48 match, industry filter, and PROC MEANS-by-year / PROC TRANSPOSE descriptive-stats pipeline from lines 124-240 of Code Task 2.sas. The WRDS RSUBMIT CAPM_BETA macro (compd.secm / ff.factors_monthly) is replaced with 8 mock firm-year CAPM-beta rows and an inline FFI48 lookup for industries 21-23 built from this repo's own Siccodes48.txt ranges (same approach as bundle t001). The join, the 21<=FFI48<=30 filter, and the transpose-by-year output shape are otherwise unchanged from Task 2."
+}

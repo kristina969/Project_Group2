@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T03:50:00Z",
+  "_captured_run_id": "r_bc2ff23213744b7a95f8e65eab0c0648",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table work.matched_betas created.",
+    "NOTE: PROC TRANSPOSE data=work.descriptive_statistics_betas",
+    "NOTE: Created 3 rows.",
+    "NOTE: PROC PRINT completed: 3 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
