@@ -1,0 +1,83 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.model_variables_2
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote work.model_variables_2 (18 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=work.model_variables_2
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: OUTEST dataset _2_reg_parms_2013 written with 6 observations.
+NOTE: DATA _2_reg_parms_2013
+
+
+NOTE: Read 6 rows from _2_reg_parms_2013.
+NOTE: Wrote _2_reg_parms_2013 (6 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=work.model_variables_2
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: OUTEST dataset _2_reg_parms_2014 written with 6 observations.
+NOTE: DATA _2_reg_parms_2014
+
+
+NOTE: Read 6 rows from _2_reg_parms_2014.
+NOTE: Wrote _2_reg_parms_2014 (6 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=work.model_variables_2
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: OUTEST dataset _2_reg_parms_2015 written with 6 observations.
+NOTE: DATA _2_reg_parms_2015
+
+
+NOTE: Read 6 rows from _2_reg_parms_2015.
+NOTE: Wrote _2_reg_parms_2015 (6 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work._2_reg_parms_
+
+
+NOTE: Read 6 rows from _2_reg_parms_2013.
+NOTE: Read 6 rows from _2_reg_parms_2014.
+NOTE: Read 6 rows from _2_reg_parms_2015.
+NOTE: Wrote work._2_reg_parms_ (18 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset work.parms has 1 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=work._2_reg_parms_
+
+NOTE: PROC PRINT completed: 18 observations printed, 5 variables
+NOTE: PROC PRINT data=work.parms
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables

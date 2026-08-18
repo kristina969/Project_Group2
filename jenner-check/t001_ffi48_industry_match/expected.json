@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T03:30:00Z",
+  "_captured_run_id": "r_fd71262c5f81427aac8be6ffdbfb2b59",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.ffi48_lookup (103 rows, 2 columns).",
+    "NOTE: Table work.matched created.",
+    "NOTE: Wrote work.funda_industry (7 rows, 11 columns).",
+    "NOTE: PROC CONTENTS completed: 7 observations, 11 variables",
+    "NOTE: PROC PRINT completed: 7 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ffi48_industry_match",
+  "source_file": "Code Task 1.sas",
+  "source_blob_sha": "43e50e1c722dd1003f941c68aa60fc1fd8b38966",
+  "source_commit": "e19ec34d8adedc92aecae94f3b8e87213989ea56",
+  "notes": "Adapts the SIC-to-FFI48 industry match and 21<=FFI48<=30 filter from Code Task 1.sas (the WRDS %FFI48 macro %include and the RSUBMIT COMPUSTAT download are replaced with an inline lookup table built from this repo's own Siccodes48.txt SIC ranges for industries 21-24, plus 8 mock FUNDA-shaped firm-year rows). The PROC SQL join, 21<=FFI48<=30 filter, PROC CONTENTS, and duplicate check are unchanged in structure from the original. NODUPKEYS (plural, as used in Code Task 2.sas) is not documented SAS syntax -- verified against the SAS 9.4 PROC SORT reference, which lists NODUPKEY with no S-variant alias (the S-variant aliases NOUNIKEYS/NOUNIQUEKEYS belong to the separate NOUNIQUEKEY option) -- so this bundle uses the correctly-spelled NODUPKEY instead of enshrining the repo's typo."
+}

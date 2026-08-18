@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_winsorize_macro",
+  "source_file": "Code Task 1.sas",
+  "source_blob_sha": "43e50e1c722dd1003f941c68aa60fc1fd8b38966",
+  "source_commit": "e19ec34d8adedc92aecae94f3b8e87213989ea56",
+  "notes": "Exercises the %Winsorize macro (lines 208-234 of Code Task 1.sas), copied verbatim, against a 12-row mock firm-year panel of earn_share values including two outliers (88.0, -45.0). The macro's PROC SORT / PROC MEANS P1-P99 / MERGE / conditional-cap logic all run and are printed before/after. The repo defines this macro but never calls it outside the full WRDS pipeline, so this bundle supplies the caller."
+}

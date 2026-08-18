@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_rolling_regression",
+  "source_file": "Code task 4.sas",
+  "source_blob_sha": "a4046d74c5ed7580705ce2105933dc7a6dff4f61",
+  "source_commit": "e19ec34d8adedc92aecae94f3b8e87213989ea56",
+  "notes": "Adapts the %RIRollReg2 rolling-window regression macro (lines 13-38 of Code task 4.sas) unchanged in structure -- the %do-loop over years, PROC REG with a trailing WHERE window and OUTEST=/TABLEOUT, the HouYear=%eval(&i.+1) shift, and the final 'set _2_reg_parms_:' stack. The 2009-2018 loop over 5 WRDS-derived regressors is shrunk to a 2013-2015 loop over 2 regressors (Profit_m, Risk_m) against an 18-row hand-built mock panel (3 firms x 6 years) so it runs standalone; the repo's own PROC MEANS BY _TYPE_='PARMS' summary step is kept."
+}

@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T03:45:00Z",
+  "_captured_run_id": "r_00df772c80674a2f81a9af39ea700f1b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: OUTEST dataset _2_reg_parms_2013 written with 6 observations.",
+    "NOTE: OUTEST dataset _2_reg_parms_2014 written with 6 observations.",
+    "NOTE: OUTEST dataset _2_reg_parms_2015 written with 6 observations.",
+    "NOTE: Wrote work._2_reg_parms_ (18 rows, 9 columns).",
+    "NOTE: PROC PRINT completed: 18 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

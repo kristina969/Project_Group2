@@ -1,0 +1,48 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.funda_industry
+Observations:  7
+Variables:     11
+
+Variables (in creation order):
+
+  #  Variable  Type    Len  Format     Label
+---  --------  ----  -----  ---------  -----
+  1  gvkey     Char      6             
+  2  iid       Char      3             
+  3  datadate   Num      8  DDMMYY10.  
+  4  fyear      Num      8             
+  5  sich       Num      8             
+  6  csho       Num      8  BEST12.1   
+  7  prcc_f     Num      8  BEST12.2   
+  8  ib         Num      8  BEST12.1   
+  9  spi        Num      8  BEST12.1   
+ 10  sale       Num      8  BEST12.1   
+ 11  ffi48      Num      8             
+
+-------------------------------------------------------------------------------
+
+                                        Firms matched to FFI48 industries 21-30
+
+ gvkey  iid    datadate  sich  ffi48    sale
+001234  01   31/12/2015  3510     21     890
+001234  01   31/12/2016  3510     21   910.4
+005678  01   31/12/2015  3620     22   210.6
+005678  01   31/12/2016  3620     22   225.9
+009012  01   31/12/2015  3711     23    4500
+009012  01   31/12/2016  3711     23  4720.3
+013456  01   31/12/2015  3721     24    1600
+
+                                           Firm-year counts by FFI48 industry
+
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+ffi48    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+21               2     28.57            2        28.57
+22               2     28.57            4        57.14
+23               2     28.57            6        85.71
+24               1     14.29            7       100.00
